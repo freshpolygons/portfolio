@@ -9,6 +9,7 @@ export type Project = {
   technologies: string[]
   image: string
   cardImage?: string
+  cardImageAlt?: string
   imageAlt: string
   imageCaption?: string
   accent: string
@@ -38,6 +39,8 @@ export const projects: Project[] = [
     description: 'A modular Unity and C# framework for reusable, interconnected gameplay systems.',
     technologies: ['Unity', 'C#', 'Framework'],
     image: 'media/gamecore/gamecore_architecture.png',
+    cardImage: 'media/gamecore/gamecore_thumb.png',
+    cardImageAlt: 'GameCore modular gameplay framework and its combat, inventory, AI, quest, faction, dialogue, stats, and traversal systems',
     imageAlt: 'GameCore architecture diagram',
     imageCaption: 'GameCore architecture overview',
     accent: 'teal',
@@ -119,28 +122,28 @@ export const projects: Project[] = [
   {
     slug: 'blv-first-steps',
     title: 'BLV First Steps',
-    pageHeading: 'BLV First Steps: Interactive Training Application',
-    seoTitle: 'BLV First Steps Interactive Training Software | Bill Hayes',
-    seoDescription: 'A Unity and C# training application organized around chapters, lessons, skills, a training room, and guided interactive activities.',
+    pageHeading: 'BLV FirstSteps: Accessible VoiceOver Training for Children',
+    seoTitle: 'BLV FirstSteps VoiceOver Training App | Bill Hayes',
+    seoDescription: 'An accessible Unity and C# iPad app that teaches VoiceOver gestures through guided games for blind and low-vision children ages 3–8.',
     classification: 'Professional',
-    description: 'A Unity and C# training application organized around chapters, lessons, skills, and guided activities.',
-    technologies: ['Unity', 'C#', 'Interactive Training'],
+    description: 'An accessible iPad learning app that teaches VoiceOver gestures through guided games for blind and low-vision children ages 3–8.',
+    technologies: ['Unity', 'C#', 'iPad', 'Accessibility', 'VoiceOver', 'Interactive Training'],
     image: 'media/blv-first-steps/blv_hero.png',
-    imageAlt: 'BLV First Steps hero image',
-    imageCaption: 'BLV First Steps',
+    imageAlt: 'BLV FirstSteps accessible VoiceOver training app for children',
+    imageCaption: 'BLV FirstSteps by ObjectiveEd',
     accent: 'blue',
     featured: true,
     featuredOrder: 5,
-    overview: 'BLV First Steps presents structured training content through chapters, a training room, settings, lessons, and skill-based activities. Its Unity project data organizes chapters, lessons, and reusable skills so content can be assembled into guided learning sequences.',
+    overview: 'Built for ObjectiveEd as part of the BLV Steps product family, BLV FirstSteps is a comprehensive VoiceOver training app for blind and low-vision children ages 3–8. It combines accessible iPad interaction with guided, skill-building games that teach essential gestures while reinforcing nursery rhymes, grouping, counting, and other early-learning concepts. Designed for teachers of students with visual impairments and parents, the app automatically guides learners from goal to goal.',
     role: [
-      'Built the Unity application structure for chapters, lessons, skills, and training-room activities.',
-      'Organized reusable content data for guided learning sequences.',
-      'Implemented the main navigation, settings, and training interfaces shown in the application.',
+      'Built the Unity and C# application structure and iPad interaction workflow for ObjectiveEd.',
+      'Organized chapters, lessons, goals, and reusable skill data into guided learning sequences with automatic progression.',
+      'Implemented accessible navigation, settings, training-room activities, and VoiceOver gesture practice for children, TVIs, and parents.',
     ],
     highlights: [
-      'Data-driven chapter, lesson, and skill organization.',
-      'Dedicated training-room and settings flows.',
-      'Reusable Unity content assets for interactive activities.',
+      'VoiceOver gestures taught through accessible, play-based iPad activities.',
+      'Data-driven chapter, lesson, goal, and skill organization with guided progression.',
+      'Part of ObjectiveEd’s wider BLV Steps ecosystem for accessible skill development.',
     ],
     gallery: [
       {
@@ -162,6 +165,16 @@ export const projects: Project[] = [
         src: 'media/blv-first-steps/screenshot_04.png',
         alt: 'BLV First Steps screenshot 04',
         caption: 'BLV First Steps screenshot',
+      },
+    ],
+    externalLinks: [
+      {
+        label: 'BLV FirstSteps at ObjectiveEd',
+        url: 'https://www.objectiveed.com/blvsteps.html',
+      },
+      {
+        label: 'ObjectiveEd orientation and mobility games',
+        url: 'https://helpbvi.objectiveed.com/om-games',
       },
     ],
   },
