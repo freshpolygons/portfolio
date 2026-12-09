@@ -17,11 +17,12 @@ export type Project = {
   featuredOrder?: number
   umbrella?: boolean
   parentId?: string
-  overview?: string
+  overview?: string | string[]
   role?: string[]
   highlights?: string[]
   gallery?: { src: string; alt: string; caption?: string }[]
   youtubeIds?: string[]
+  primaryLink?: { label: string; url: string }
   externalLinks?: { label: string; url: string; icon?: string }[]
   relatedIds?: string[]
 }
@@ -44,8 +45,6 @@ export const projects: Project[] = [
     imageAlt: 'GameCore modular gameplay framework showing connected combat, inventory, AI, quest, faction, dialogue, stats, and traversal systems',
     imageCaption: 'GameCore modular gameplay framework',
     accent: 'teal',
-    featured: true,
-    featuredOrder: 4,
     parentId: 'orc-powered-games',
     overview: 'GameCore is a reusable gameplay foundation built around actors, capability domains, and swappable implementations. It gives players, enemies, allies, and NPCs a consistent structure while keeping Unity gameplay systems loosely coupled through contracts and events.',
     role: [
@@ -76,17 +75,36 @@ export const projects: Project[] = [
     title: 'GLP Learning Studio',
     pageHeading: 'GLP Learning Studio: Learning Management Platform',
     seoTitle: 'GLP Learning Studio Learning Management Platform | Bill Hayes',
-    seoDescription: 'A learning management platform for organizing classrooms, student activities, assignments, and results.',
+    seoDescription: 'A functional learning management prototype with educator and student workspaces, activity collections, assessments, and progress reporting.',
     classification: 'Web Application',
-    description: 'A learning management platform for organizing classrooms, student activities, assignments, and results.',
+    description: 'A functional learning management prototype for managing classrooms, delivering activities, and tracking student progress.',
     technologies: ['Web Application', 'Learning Management', 'Education Technology'],
     image: 'media/learning-studio/glp_hero.png',
     cardImage: 'media/learning-studio/glp_card.png',
-    cardImageAlt: 'GLP Learning Studio student activity workspace',
+    cardImageAlt: 'GLP Learning Studio promotional artwork featuring the activity library and student workspace',
     imageAlt: 'GLP Learning Studio learning management platform across teacher and student workspaces',
     imageCaption: 'GLP Learning Studio',
     accent: 'purple',
-    overview: 'Project overview and additional context coming soon.',
+    featured: true,
+    featuredOrder: 1,
+    overview: [
+      'GLP Learning Studio is a custom web-based learning management system (LMS) that brings classroom administration, interactive learning, and assessment into one platform. Its modular activity library provides a foundation for adding subjects and developing new interactive and gamified learning experiences.',
+      'The live application is a functional development prototype for demonstration. It is not deployed in schools or approved for use with real student data.',
+    ],
+    role: [
+      'Independently conceived, designed, and developed the platform, taking ownership of its architecture, user experience, application development, and deployment.',
+      'Leveraged more than a decade of professional experience in enterprise training and educational software to translate established instructional workflows into an integrated digital learning platform.',
+    ],
+    highlights: [
+      'Role-based authentication and dedicated educator and student workspaces.',
+      'Classroom management, student enrollment, and student account creation.',
+      'Searchable activity library with subject and grade-level filtering.',
+      'Modular activity collections for structured lesson delivery.',
+      'Configurable assessment assignments for educators and interactive activity completion for students.',
+      'Student progress tracking and centralized educator reporting.',
+      'Themeable user interface.',
+    ],
+    primaryLink: { label: 'Launch Live Application', url: 'https://learn.orcpoweredgames.com/' },
     gallery: [
       {
         src: 'media/learning-studio/screen_01.png',
@@ -115,25 +133,32 @@ export const projects: Project[] = [
     title: 'iFiction Toolkit',
     pageHeading: 'iFiction Toolkit: Unity Tools for Interactive Fiction',
     seoTitle: 'iFiction Toolkit Unity Authoring Tools | Bill Hayes',
-    seoDescription: 'Unity and C# authoring tools for interactive fiction and educational visual-novel applications delivered on iOS.',
+    seoDescription: 'ObjectiveEd’s reusable Unity and C# narrative framework let writers and QA independently produce and validate educational interactive fiction for iOS.',
     classification: 'Professional',
-    description: 'Unity and C# authoring tools for interactive fiction and educational visual-novel applications on iOS.',
+    description: 'A Unity narrative framework and authoring tools that let writers and QA independently build and test educational stories.',
     technologies: ['Unity', 'C#', 'iOS'],
     image: 'media/ifiction-toolkit/hero-image.png',
     cardImage: 'media/ifiction-toolkit/card-image.png',
     imageAlt: 'iFiction Toolkit hero image',
     imageCaption: 'iFiction Toolkit',
     accent: 'blue',
-    overview: 'iFiction Toolkit combines a reusable visual-novel runtime with Unity authoring tools for organizing characters, dialogue, story content, and interactive scenes. It supported educational interactive-fiction applications delivered on iOS.',
+    featured: true,
+    featuredOrder: 2,
+    overview: [
+      'iFiction Toolkit is a reusable interactive narrative framework and content authoring toolchain developed at ObjectiveEd for educational interactive fiction on iOS.',
+      'The framework separated narrative production from application engineering. Writers and QA personnel could assemble, configure, and validate stories independently without involving an engineer at every stage. ObjectiveEd used the framework to produce approximately ten educational titles.',
+    ],
     role: [
-      'Built the Unity and C# framework and authoring workflow for interactive-fiction content.',
-      'Implemented runtime presentation for dialogue, characters, story navigation, pause, and story-log interfaces.',
-      'Supported the production of educational visual-novel applications for iOS.',
+      'Architected and developed the Unity and C# narrative framework and integrated authoring tools as ObjectiveEd’s lead Unity developer.',
+      'Worked with writers, content creators, and QA personnel to translate production requirements into reusable software systems and authoring workflows they could use independently.',
+      'Owned narrative presentation, content integration, character configuration, voice integration, testing workflows, and iOS application deployment.',
     ],
     highlights: [
-      'Reusable visual-novel runtime and content-authoring workflow.',
-      'Character, dialogue, scene, and story-state presentation systems.',
-      'Reader-oriented navigation and story-log interfaces.',
+      'Reusable, data-driven narrative runtime and application infrastructure supporting approximately ten educational titles.',
+      'Custom Unity editor tools for script importing and structured narrative content configuration.',
+      'Character, dialogue, voice, scene, and story-state integration.',
+      'Reader navigation, pause controls, and story-log interfaces.',
+      'Authoring tools for non-engineering teams and independent content testing and validation by QA.',
     ],
     gallery: [
       {
@@ -172,7 +197,7 @@ export const projects: Project[] = [
     imageCaption: 'BLV FirstSteps by ObjectiveEd',
     accent: 'blue',
     featured: true,
-    featuredOrder: 5,
+    featuredOrder: 3,
     overview: 'Built for ObjectiveEd as part of the BLV Steps product family, BLV FirstSteps is a comprehensive VoiceOver training app for blind and low-vision children ages 3–8. It combines accessible iPad interaction with guided, skill-building games that teach essential gestures while reinforcing nursery rhymes, grouping, counting, and other early-learning concepts. Designed for teachers of students with visual impairments and parents, the app automatically guides learners from goal to goal.',
     role: [
       'Built the Unity and C# application structure and iPad interaction workflow for ObjectiveEd.',
@@ -222,9 +247,9 @@ export const projects: Project[] = [
     title: 'Raytheon VR',
     pageHeading: 'Raytheon VR: Interactive Virtual Reality Experiences',
     seoTitle: 'Raytheon Virtual Reality Experiences | Bill Hayes',
-    seoDescription: 'Interactive VR demonstrations for Raytheon, including controller-driven training and product-visualization scenarios for HTC Vive.',
+    seoDescription: 'An internal VR initiative at Raytheon Professional Services that grew into enterprise training, technical demonstrations, and commercial engagements.',
     classification: 'Professional',
-    description: 'Interactive VR demonstrations for Raytheon spanning training and product visualization.',
+    description: 'An internal VR initiative that grew into enterprise training, client demonstrations, and commercial immersive projects.',
     technologies: ['Virtual Reality', 'HTC Vive', 'Interactive Training'],
     image: 'media/raytheon-vr/raytheon-vr-card.png',
     cardImage: 'media/raytheon-vr/raytheon-vr-card.png',
@@ -232,17 +257,26 @@ export const projects: Project[] = [
     imageCaption: 'Raytheon VR',
     accent: 'steel',
     featured: true,
-    featuredOrder: 6,
-    overview: 'Raytheon VR brings multiple interactive scenarios into room-scale virtual reality. Existing footage shows a controller-driven ATM security lesson and a vehicle configuration experience with paint, wheel, and environment controls.',
+    featuredOrder: 4,
+    overview: [
+      'These immersive training applications, interactive simulations, and demonstrations began as an internal research and development initiative at Raytheon Professional Services. It explored how emerging VR technology could support enterprise learning and technical training.',
+      'The initiative earned executive sponsorship, supported client demonstrations and business development, and contributed to new commercial immersive training engagements.',
+      'The footage below shows a controller-driven ATM security lesson and a room-scale vehicle configuration demo with paint, wheel, and environment controls.',
+    ],
     role: [
-      'Developed interactive virtual-reality demonstrations for Raytheon.',
-      'Built in-world interfaces and motion-controller interactions for guided scenarios.',
-      'Created training and product-visualization experiences for live headset demonstrations.',
+      'Established an internal VR development capability through hands-on research, prototyping, software engineering, and technical demonstrations.',
+      'Worked with instructional designers, subject matter experts, business development teams, and enterprise clients to translate technical training requirements into interactive experiences.',
+      'Served as a primary Unity and VR developer across work involving John Deere, General Motors/ACDelco, DTE Energy, and NCR.',
+      'Architected a multilingual John Deere training application that adapted detailed tractor CAD data for real-time use on Samsung Gear VR, supporting an approximately $250,000 commercial engagement.',
     ],
     highlights: [
-      'Room-scale HTC Vive interaction and tracked controllers.',
-      'ATM tampering and security training scenario.',
-      'Vehicle paint, wheel, and environment visualization controls.',
+      'Unity and C# immersive application development.',
+      'Oculus Rift, HTC Vive, Samsung Gear VR, and Leap Motion integration, including room-scale headset and tracked controller interactions.',
+      'Real-time optimization of detailed industrial CAD assets.',
+      'Interactive technical training and equipment visualization.',
+      'Multilingual training application architecture.',
+      'Enterprise technology demonstrations and commercial prototypes.',
+      'Collaboration with instructional designers and subject matter experts.',
     ],
     gallery: [
       {
@@ -283,7 +317,7 @@ export const projects: Project[] = [
     imageCaption: 'Material Forge',
     accent: 'teal',
     featured: true,
-    featuredOrder: 3,
+    featuredOrder: 6,
     overview: 'Material Forge turns texture collections into validated PBR material packs. Its workflow prepares source images with Real-ESRGAN, previews albedo, normal, height, ambient-occlusion, roughness, and metallic maps, inspects results on a 3D mesh, and builds Unity URP or itch.io outputs.',
     role: [
       'Built the prepare, validate, preview, and output workflow for material-pack production.',
@@ -333,7 +367,7 @@ export const projects: Project[] = [
     imageCaption: 'Machine Elves multi-agent Command Center and workflow environment',
     accent: 'purple',
     featured: true,
-    featuredOrder: 2,
+    featuredOrder: 5,
     umbrella: true,
     overview: 'Machine Elves is an AI agent orchestration layer and backend for coordinating multiple specialized agents across projects, tools, and repeatable workflows. A .NET backend manages canonical jobs, workflow state, tools, workers, messages, validation, and review, while a Tauri and React Command Center provides visual operations and workflow authoring. The Compound places agents in a shared virtual environment where GOAP-driven behavior, movement, needs, station use, and current work remain visible.',
     role: [
@@ -388,8 +422,6 @@ export const projects: Project[] = [
     imageAlt: 'Job Goblin market research and lead discovery interface',
     imageCaption: 'Job Goblin market research and lead discovery workspace',
     accent: 'green',
-    featured: true,
-    featuredOrder: 1,
     parentId: 'machine-elves',
     overview: 'Job Goblin is a desktop lead-generation and opportunity-management tool that scouts public sources for open and potential employment, contract, development, and outreach opportunities. Research is ranked against customizable search identities, allowing the same workflow to represent a personal professional profile, a business brand, or an individual product. Qualified leads can move into persistent company, opportunity, application, correspondence, and follow-up tracking.',
     role: [

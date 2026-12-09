@@ -1,10 +1,11 @@
 import { getProject, projects } from './data/projects'
+import { profile } from './data/profile'
 
 export const SITE_URL = 'https://billhayes.dev'
 
-export const HOME_TITLE = 'Bill Hayes | Creative Technologist'
-export const HOME_DESCRIPTION = 'Bill Hayes is a Creative Technologist building interactive software, Unity and C# game systems, developer tools, desktop applications, and AI workflow automation.'
-export const HOME_HEADING = 'Designing and building interactive systems, tools, and games.'
+export const HOME_TITLE = 'Bill Hayes | Software Engineer & Creative Technologist'
+export const HOME_DESCRIPTION = 'Bill Hayes builds learning platforms, interactive applications, immersive training, developer tools, and AI automation.'
+export const HOME_HEADING = `${profile.headline.lead} ${profile.headline.emphasis}`
 
 export type PageMetadata = {
   pathname: string
