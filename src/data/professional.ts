@@ -19,7 +19,7 @@ export const awards: Award[] = [
   },
   {
     title: 'IIS Spot Award',
-    distinction: 'Outstanding Performance, 2014',
+    distinction: 'Outstanding Performance',
     description: 'Recognized for developing interactive learning games for NCR, including Fast Checkout, Reveal, Lingo Bowl, On Target, and Glossary.',
   },
   {
@@ -34,7 +34,7 @@ export const awards: Award[] = [
   },
   {
     title: 'IIS Spot Award',
-    distinction: 'Development Excellence, 2015',
+    distinction: 'Development Excellence',
     description: 'Recognized for PSAV Development Excellence.',
   },
 ]
@@ -64,8 +64,6 @@ export const recommendation = {
   name: 'Todd Sand',
   role: 'Media Department Manager',
   employer: 'Raytheon Professional Services',
-  date: 'October 17, 2019',
-  dateTime: '2019-10-17',
   excerpts: [
     'Bill has a creative mind and is passionate about the quality of his work.',
     'Bill has also been a contributor of many business development and professional demonstrations, where he, with great energy and enthusiasm, has coached and educated several individuals with VR experiences.',

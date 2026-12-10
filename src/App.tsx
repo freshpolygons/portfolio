@@ -159,7 +159,6 @@ function ProfessionalRecommendation() {
         <strong>{recommendation.name}</strong>
         <span>{recommendation.role}</span>
         <span>{recommendation.employer}</span>
-        <time dateTime={recommendation.dateTime}>{recommendation.date}</time>
       </figcaption>
     </figure>
   </section>
@@ -188,7 +187,7 @@ function ProfessionalExperience() {
 
 function ProjectCard({ project }: { project: Project }) {
   return (
-    <Link className={`project-card project-${project.accent}`} to={`/work/${project.slug}/`} aria-label={`View ${project.title} project details`}>
+    <Link className={`project-card project-${project.accent}`} data-project={project.slug} to={`/work/${project.slug}/`} aria-label={`View ${project.title} project details`}>
       <img src={mediaUrl(project.cardImage || project.image)} alt={project.cardImageAlt || project.imageAlt} loading={project.featured ? 'eager' : 'lazy'} />
       <span className="project-card-shade" aria-hidden="true" />
       <span className="card-classification">{project.classification}</span>

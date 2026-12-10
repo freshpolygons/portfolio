@@ -84,6 +84,13 @@ main { overflow: clip; }
 .project-card:hover { border-color: var(--green); transform: translateY(-3px); }
 .project-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
 .project-card:hover img { transform: scale(1.035); }
+.project-card[data-project="glp-learning-studio"] { background: #100d2a; }
+.project-card[data-project="glp-learning-studio"] > img {
+  --art-offset: 20px;
+  object-position: left var(--art-offset);
+  transform-origin: top left;
+  mask-image: linear-gradient(to bottom, transparent var(--art-offset), black calc(var(--art-offset) + 13px));
+}
 .project-card-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.08) 12%, rgba(3,8,10,.02) 36%, rgba(3,9,11,.83) 63%, #050b0c 100%); pointer-events: none; }
 .card-classification { position: absolute; left: 20px; top: 12px; z-index: 1; display: inline-flex; align-items: center; border: 1px solid #3fec57; border-radius: 30px; padding: 5px 14px; background: rgba(10,26,20,.72); text-transform: uppercase; font-size: 11px; line-height: 1; font-weight: 700; box-shadow: 0 0 12px rgba(0,0,0,.4); }
 .project-card-content { position: absolute; left: 24px; right: 21px; bottom: 19px; z-index: 1; display: flex; flex-direction: column; }
@@ -118,7 +125,6 @@ main { overflow: clip; }
 .recommendation blockquote p + p { margin-top: 13px; }
 .recommendation figcaption { display: grid; gap: 4px; color: var(--muted); font-size: 14px; line-height: 1.4; }
 .recommendation figcaption strong { color: var(--text); font-size: 16px; }
-.recommendation figcaption time { margin-top: 4px; }
 
 .about-section { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: linear-gradient(135deg, #0a1113, #0c1715 58%, #091011); scroll-margin-top: 0; }
 .about-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(32px, 7vw, 105px); padding-block: 78px; }
