@@ -50,7 +50,7 @@ export function getPageMetadata(pathname: string): PageMetadata {
       canonical: `${SITE_URL}/`,
       heading: HOME_HEADING,
       summary: HOME_DESCRIPTION,
-      image: `${SITE_URL}/media/me-portrait.png`,
+      image: absoluteUrl('/media/og-image.png'),
       indexable: true,
       type: 'website',
     }

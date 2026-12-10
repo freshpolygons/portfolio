@@ -6,6 +6,7 @@ export type Project = {
   seoDescription: string
   classification: string
   description: string
+  cardDescription?: string
   technologies: string[]
   image: string
   cardImage?: string
@@ -78,6 +79,7 @@ export const projects: Project[] = [
     seoDescription: 'A functional learning management prototype with educator and student workspaces, activity collections, assessments, and progress reporting.',
     classification: 'Web Application',
     description: 'A functional learning management prototype for managing classrooms, delivering activities, and tracking student progress.',
+    cardDescription: 'Learning management systems',
     technologies: ['Web Application', 'Learning Management', 'Education Technology'],
     image: 'media/learning-studio/glp_hero.png',
     cardImage: 'media/learning-studio/glp_card.png',
@@ -136,6 +138,7 @@ export const projects: Project[] = [
     seoDescription: 'ObjectiveEd’s reusable Unity and C# narrative framework let writers and QA independently produce and validate educational interactive fiction for iOS.',
     classification: 'Professional',
     description: 'A Unity narrative framework and authoring tools that let writers and QA independently build and test educational stories.',
+    cardDescription: 'Educational content authoring',
     technologies: ['Unity', 'C#', 'iOS'],
     image: 'media/ifiction-toolkit/hero-image.png',
     cardImage: 'media/ifiction-toolkit/card-image.png',
@@ -191,6 +194,7 @@ export const projects: Project[] = [
     seoDescription: 'An accessible Unity and C# iPad app that teaches VoiceOver gestures through guided games for blind and low-vision children ages 3–8.',
     classification: 'Professional',
     description: 'An accessible iPad learning app that teaches VoiceOver gestures through guided games for blind and low-vision children ages 3–8.',
+    cardDescription: 'Accessible educational software',
     technologies: ['Unity', 'C#', 'iPad', 'Accessibility', 'VoiceOver', 'Interactive Training'],
     image: 'media/blv-first-steps/blv_hero.png',
     imageAlt: 'BLV FirstSteps accessible VoiceOver training app for children',
@@ -250,6 +254,7 @@ export const projects: Project[] = [
     seoDescription: 'An internal VR initiative at Raytheon Professional Services that grew into enterprise training, technical demonstrations, and commercial engagements.',
     classification: 'Professional',
     description: 'An internal VR initiative that grew into enterprise training, client demonstrations, and commercial immersive projects.',
+    cardDescription: 'Enterprise training innovation',
     technologies: ['Virtual Reality', 'HTC Vive', 'Interactive Training'],
     image: 'media/raytheon-vr/raytheon-vr-card.png',
     cardImage: 'media/raytheon-vr/raytheon-vr-card.png',
@@ -310,6 +315,7 @@ export const projects: Project[] = [
     seoDescription: 'A desktop production tool for preparing textures, validating PBR maps, previewing materials, and exporting Unity URP and itch.io packs.',
     classification: 'Developer Tool',
     description: 'A production tool for preparing, validating, previewing, and exporting PBR material packs.',
+    cardDescription: 'Multimedia production tooling',
     technologies: ['Developer Tools', 'PBR Materials', 'Unity URP', 'Real-ESRGAN'],
     image: 'media/material-forge/hero-image.png',
     cardImage: 'media/material-forge/card-image.png',
@@ -360,6 +366,7 @@ export const projects: Project[] = [
     seoDescription: 'A .NET and Tauri platform for coordinating AI agents, GOAP-driven virtual behavior, customizable workflows, tools, workers, and human review.',
     classification: 'Independent / R&D',
     description: 'A .NET orchestration backend and desktop command center for coordinating AI agents, GOAP behavior, and customizable workflows.',
+    cardDescription: 'AI orchestration & automation',
     technologies: ['C#', '.NET', 'React', 'Tauri', 'AI Orchestration', 'GOAP'],
     image: 'media/machine-elves/machine-elves-hero.png',
     cardImage: 'media/machine-elves/machine-elves-card.png',

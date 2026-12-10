@@ -193,7 +193,7 @@ function ProjectCard({ project }: { project: Project }) {
       <span className="card-classification">{project.classification}</span>
       <span className="project-card-content">
         <span className="card-title">{project.title}</span>
-        <span className="card-description">{project.description}</span>
+        <span className="card-description">{project.cardDescription ?? project.description}</span>
         <span className="card-bottom"><span className="tags">{project.technologies.slice(0, 4).map((tech) => <span key={tech}>{tech}</span>)}</span><ArrowIcon diagonal /></span>
       </span>
     </Link>
@@ -205,6 +205,10 @@ function Home() {
   const featuredProjects = projects
     .filter((project) => project.featured)
     .sort((left, right) => (left.featuredOrder ?? Number.MAX_SAFE_INTEGER) - (right.featuredOrder ?? Number.MAX_SAFE_INTEGER))
+  const featuredGroups = [
+    { title: 'Educational Technology', projects: featuredProjects.slice(0, 3) },
+    { title: 'Enterprise Innovation & Engineering', projects: featuredProjects.slice(3) },
+  ]
   const otherProjects = projects.filter((project) => !project.featured)
   useEffect(() => {
     const target = new URLSearchParams(location.search).get('section')
@@ -232,7 +236,14 @@ function Home() {
     </section>
     <section className="work-section shell" id="work" aria-labelledby="work-heading">
       <div className="section-heading work-heading"><h2 id="work-heading">Featured Work</h2><p>Selected projects in learning technology, immersive training, AI automation, and production tooling.</p><Link to={sectionLink('more-work')} className="text-link">View All Work <ArrowIcon /></Link></div>
-      <div className="project-grid featured-grid">{featuredProjects.map((project) => <ProjectCard key={project.slug} project={project} />)}</div>
+      {featuredGroups.map((group) => (
+        <div className="featured-group" key={group.title}>
+          <h3>{group.title}</h3>
+          <div className="project-grid featured-grid">
+            {group.projects.map((project) => <ProjectCard key={project.slug} project={project} />)}
+          </div>
+        </div>
+      ))}
     </section>
     <AwardsAndCredentials />
     <ProfessionalRecommendation />
